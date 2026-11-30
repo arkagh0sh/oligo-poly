@@ -4,6 +4,12 @@ A Rust library for polynomial rings under oligomorphic group actions.
 Its goal is to implement the equivariant Buchberger algorithm of
 A. Ghosh and A. Lopez, *Computability of equivariant Gröbner bases* (2025).
 
+**Try it in your browser: <https://arkagh0sh.github.io/Oligo-poly/>.** The page
+needs no installation, and it also works offline once saved. Click the image to
+open it.
+
+[![The web page, with an equivariant Gröbner basis over the dense meet-tree](web/screenshot.png)](https://arkagh0sh.github.io/Oligo-poly/)
+
 ## Status
 
 - Polynomial rings over a field, with variables of any ordered type, and
@@ -106,6 +112,7 @@ cargo run --release --features equivariant --example elimination_scaling -- --va
 
 ## The web page
 
+The page is published at <https://arkagh0sh.github.io/Oligo-poly/>.
 `web/` builds a single HTML file that computes equivariant Gröbner bases in the
 browser, over the symbolic atoms of the dense linear order or of the dense
 meet-tree. The WebAssembly module and the Web Worker are inside the file, so it
